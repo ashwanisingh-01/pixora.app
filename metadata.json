@@ -1,0 +1,6 @@
+{
+  "name": "Pixora",
+  "description": "Full-stack visual social network featuring stories, reels, live streaming, rich media creation, direct messaging, and discovery.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
